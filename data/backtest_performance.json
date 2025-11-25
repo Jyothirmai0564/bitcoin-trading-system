@@ -1,0 +1,15 @@
+{
+  "initial_capital": 100000,
+  "final_portfolio_value": 83820.9495415281,
+  "total_return_percent": -16.179050458471902,
+  "realized_profit": 58977.18796229628,
+  "btc_holdings": 0.5218487584966708,
+  "remaining_cash": 37846.0739179714,
+  "total_trades": 65,
+  "ai_decisions": 8,
+  "rule_decisions": 57,
+  "backtest_date": "2025-11-25 22:16:05",
+  "data_period": "2025-05-29 00:00:00 to 2025-11-25 00:00:00",
+  "data_points_processed": 4321,
+  "alerts_sent": 4
+}
